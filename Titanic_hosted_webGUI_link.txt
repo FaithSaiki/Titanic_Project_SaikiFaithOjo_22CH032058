@@ -1,0 +1,6 @@
+Name: SAIKI FAITH OJO 
+Matric Number:22CH032058
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: https://titanic-project-ijehchukwukanmadustephen.onrender.com/
+GitHub repository link: https://github.com/Ijehchukwuka/Titanic_Project_IjehChukwukanmaduStephen_22CH032020
